@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Red Invisible: Coordenadas de la Tierra</title>
+    <style>
+        :root {
+            --primary: #0077b6;
+            --secondary: #00b4d8;
+            --dark: #03045e;
+            --light: #caf0f8;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark), var(--primary));
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -50px auto 40px;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--light);
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .intro {
+            font-size: 1.2rem;
+            color: #555;
+            border-left: 5px solid var(--secondary);
+            padding-left: 20px;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .card {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 10px;
+            border-top: 5px solid var(--primary);
+        }
+
+        .image-box {
+            background: #eee;
+            width: 100%;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th {
+            background-color: var(--primary);
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark);
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Navegando el Planeta</h1>
+    <p>Escalas, Coordenadas y la Tecnología que Mueve al Mundo</p>
+</header>
+
+<div class="container">
+    <p class="intro">
+        Nuestro planeta es una esfera vasta y compleja. Para poder entenderla, medirla y —sobre todo— no perdernos en ella, los cartógrafos diseñaron un sistema de rejillas matemáticas llamado <strong>Coordenadas Geográficas</strong>.
+    </p>
+
+    <h2>1. La Escala: El Mundo en tus Manos</h2>
+    <p>
+        La escala es la relación de proporción que existe entre las medidas reales de la Tierra y su representación en un mapa. Sin ella, sería imposible proyectar la inmensidad de los océanos en la pantalla de un smartphone.
+    </p>
+    
+    <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=80" alt="Mapa y brújula">
+    </div>
+
+    <h2>2. Paralelos y Latitud</h2>
+    <p>
+        Son líneas horizontales imaginarias que rodean la Tierra. El paralelo principal es el <strong>Ecuador (0°)</strong>, que divide al mundo en Norte y Sur.
+    </p>
+    
+    <div class="grid">
+        <div class="card">
+            <h3>Función Climática</h3>
+            <p>Los paralelos definen las zonas térmicas. Cuanto más cerca del Ecuador, más calor; cuanto más cerca de los Polos (90°), más frío.</p>
+        </div>
+        <div class="card">
+            <h3>Líneas Clave</h3>
+            <ul>
+                <li>Trópico de Cáncer</li>
+                <li>Trópico de Capricornio</li>
+                <li>Círculos Polares</li>
+            </ul>
+        </div>
+    </div>
+
+    
+
+    <h2>3. Meridianos y Longitud</h2>
+    <p>
+        Son líneas verticales que van de polo a polo. El más famoso es el <strong>Meridiano de Greenwich (0°)</strong>. Midan la distancia hacia el Este o el Oeste.
+    </p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Concepto</th>
+                <th>Meridiano de Greenwich</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Ubicación</strong></td>
+                <td>Londres, Inglaterra</td>
+            </tr>
+            <tr>
+                <td><strong>Función</strong></td>
+                <td>Define la hora mundial (Husos horarios)</td>
+            </tr>
+            <tr>
+                <td><strong>División</strong></td>
+                <td>Hemisferio Oriental y Occidental</td>
+            </tr>
+        </tbody>
+    </table>
+
+    
+
+[Image of the prime meridian on a globe showing longitude lines]
+
+
+    <h2>4. ¿Para qué sirven hoy en día?</h2>
+    <p>
+        Lejos de ser solo teoría, este sistema es el corazón de la vida moderna:
+    </p>
+    <ul>
+        <li><strong>GPS:</strong> Tu ubicación en Google Maps se basa en la intersección exacta de un paralelo y un meridiano.</li>
+        <li><strong>Aviación:</strong> Los aviones siguen rutas de coordenadas para cruzar océanos sin desviarse.</li>
+        <li><strong>Emergencias:</strong> Los barcos en peligro emiten su latitud y longitud para ser rescatados con precisión milimétrica.</li>
+    </ul>
+
+    <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM9mAq6lMjCucScBHEDtg577L1o21AjoEZSw&s" alt="Tecnología GPS">
+    </div>
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 - Artículo Educativo de Geografía Moderna</p>
+    <p>Diseñado para mentes curiosas</p>
+</div>
+
+</body>
+</html>
